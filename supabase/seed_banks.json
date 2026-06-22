@@ -1,0 +1,12 @@
+[
+  {"code": "BCA", "name": "Bank Central Asia"},
+  {"code": "BRI", "name": "Bank Rakyat Indonesia"},
+  {"code": "BNI", "name": "Bank Negara Indonesia"},
+  {"code": "MANDIRI", "name": "Bank Mandiri"},
+  {"code": "CIMB", "name": "CIMB Niaga"},
+  {"code": "BTN", "name": "Bank Tabungan Negara"},
+  {"code": "BSI", "name": "Bank Syariah Indonesia"},
+  {"code": "PERMATA", "name": "Permata Bank"},
+  {"code": "DANAMON", "name": "Bank Danamon"},
+  {"code": "OCBC", "name": "OCBC"}
+]
